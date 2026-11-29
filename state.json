@@ -105,6 +105,13 @@
           "block_hash": "0xce530a190cc83d755804c9e5e872ae45ed7a24e868e6c1667a1f5eb1b3f5c953",
           "date": "2026-11-23T14:47:12+00:00",
           "block_url": "https://assethub-kusama.subscan.io/block/24178151"
+        },
+        {
+          "spec_version": 2006000,
+          "block_number": 24425981,
+          "block_hash": "0x67efcfbe687dd8bb4afffa65408f6676c7f8c20648e593e07e808cfdc5c55954",
+          "date": "2026-11-29T16:22:00+00:00",
+          "block_url": "https://assethub-kusama.subscan.io/block/24425981"
         }
       ]
     },
