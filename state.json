@@ -62,7 +62,7 @@
       "ws": "wss://kusama-asset-hub-rpc.polkadot.io",
       "field_name": "AH Kusama",
       "block_explorer_url": "https://assethub-kusama.subscan.io",
-      "last_seen_commit": "0b8ec1cbbeb32ffd503ec83876abe5cdd3844f37",
+      "last_seen_commit": "cec3194db707123041a20ad9105987cf7eec1971",
       "upgrades": [
         {
           "spec_version": 2001000,
@@ -128,7 +128,7 @@
       "ws": "wss://polkadot-asset-hub-rpc.polkadot.io",
       "field_name": "AH Polkadot",
       "block_explorer_url": "https://assethub-polkadot.subscan.io",
-      "last_seen_commit": "0b8ec1cbbeb32ffd503ec83876abe5cdd3844f37",
+      "last_seen_commit": "cec3194db707123041a20ad9105987cf7eec1971",
       "upgrades": [
         {
           "spec_version": 2000007,
