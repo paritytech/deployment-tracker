@@ -62,7 +62,7 @@
       "ws": "wss://kusama-asset-hub-rpc.polkadot.io",
       "field_name": "AH Kusama",
       "block_explorer_url": "https://assethub-kusama.subscan.io",
-      "last_seen_commit": "cec3194db707123041a20ad9105987cf7eec1971",
+      "last_seen_commit": "9d61ea85dd054c4b1bb375a6a653d7e5fc88f218",
       "upgrades": [
         {
           "spec_version": 2001000,
@@ -112,6 +112,13 @@
           "block_hash": "0x67efcfbe687dd8bb4afffa65408f6676c7f8c20648e593e07e808cfdc5c55954",
           "date": "2026-11-29T16:22:00+00:00",
           "block_url": "https://assethub-kusama.subscan.io/block/24425981"
+        },
+        {
+          "spec_version": 2007000,
+          "block_number": 24622998,
+          "block_hash": "0xeaea309f2901a72119bd9723f39f8ee08fbc31f0ed5cb2164049530d04c82878",
+          "date": "2026-12-04T11:03:12+00:00",
+          "block_url": "https://assethub-kusama.subscan.io/block/24622998"
         }
       ]
     },
@@ -128,7 +135,7 @@
       "ws": "wss://polkadot-asset-hub-rpc.polkadot.io",
       "field_name": "AH Polkadot",
       "block_explorer_url": "https://assethub-polkadot.subscan.io",
-      "last_seen_commit": "cec3194db707123041a20ad9105987cf7eec1971",
+      "last_seen_commit": "9d61ea85dd054c4b1bb375a6a653d7e5fc88f218",
       "upgrades": [
         {
           "spec_version": 2000007,
@@ -213,11 +220,18 @@
           "block_hash": "0x3633bb988b5a063171e00b8f9fc06b8fe498eb53565344875586999e3557cfae",
           "date": "2026-11-23T19:18:48+00:00",
           "block_url": "https://assethub-polkadot.subscan.io/block/23515623"
+        },
+        {
+          "spec_version": 2007000,
+          "block_number": 23983559,
+          "block_hash": "0xe220195e5c2e77cdc13ac837085dd109ea610feb8b3dde9d8b95a5c8d88e4816",
+          "date": "2026-12-04T19:09:36+00:00",
+          "block_url": "https://assethub-polkadot.subscan.io/block/23983559"
         }
       ]
     }
   ],
-  "last_processed_tag": "polkadot-stable2609-2",
+  "last_processed_tag": "polkadot-stable2611",
   "releases": [
     {
       "tag": "polkadot-stable2407-1",
@@ -48908,6 +48922,3412 @@
           "name": "snowbridge-pallet-inbound-queue-fixtures",
           "version": "0.42.0",
           "published": "2026-11-12",
+          "prs": []
+        }
+      ]
+    },
+    {
+      "tag": "polkadot-stable2611",
+      "prev_tag": "polkadot-stable2609-2",
+      "crates": [
+        {
+          "name": "pallet-statement",
+          "version": "33.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "staging-xcm",
+          "version": "26.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13019,
+            13942
+          ]
+        },
+        {
+          "name": "sp-core",
+          "version": "44.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            5841,
+            12725,
+            13528
+          ]
+        },
+        {
+          "name": "sp-dap",
+          "version": "0.5.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "parachains-runtimes-test-utils",
+          "version": "41.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-consensus-aura",
+          "version": "0.62.0",
+          "published": "2026-11-26",
+          "prs": [
+            13610
+          ]
+        },
+        {
+          "name": "pallet-elections-phragmen",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001,
+            13269
+          ]
+        },
+        {
+          "name": "hrmp-primitives",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13282,
+            13548,
+            13656
+          ]
+        },
+        {
+          "name": "cumulus-relay-chain-inprocess-interface",
+          "version": "0.44.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-election-provider-multi-block",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": [
+            12843,
+            12877,
+            13032,
+            13722,
+            13860
+          ]
+        },
+        {
+          "name": "pallet-proxy",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13462
+          ]
+        },
+        {
+          "name": "bp-bridge-hub-westend",
+          "version": "0.36.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-core",
+          "version": "0.25.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-telemetry",
+          "version": "15.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-uniques",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13742
+          ]
+        },
+        {
+          "name": "penpal-runtime",
+          "version": "0.51.0",
+          "published": "2026-11-26",
+          "prs": [
+            12581,
+            12900
+          ]
+        },
+        {
+          "name": "sp-mmr-primitives",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12676
+          ]
+        },
+        {
+          "name": "sc-utils",
+          "version": "14.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-sudo",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-transaction-storage-proof",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "substrate-state-trie-migration-rpc",
+          "version": "56.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-relay-chain-interface",
+          "version": "0.37.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "fp-coretime",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13359
+          ]
+        },
+        {
+          "name": "sc-sysinfo",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-keystore",
+          "version": "0.50.0",
+          "published": "2026-11-26",
+          "prs": [
+            13410
+          ]
+        },
+        {
+          "name": "sc-consensus-grandpa",
+          "version": "0.47.0",
+          "published": "2026-11-26",
+          "prs": [
+            13318,
+            13347,
+            13358
+          ]
+        },
+        {
+          "name": "sp-blockchain",
+          "version": "48.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-runtime-interface",
+          "version": "38.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13624
+          ]
+        },
+        {
+          "name": "sp-runtime",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            5841,
+            11724,
+            12990,
+            13491
+          ]
+        },
+        {
+          "name": "cumulus-relay-chain-streams",
+          "version": "0.15.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-core-pvf-checker",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-network-sync",
+          "version": "0.61.0",
+          "published": "2026-11-26",
+          "prs": [
+            12979,
+            13126,
+            13131,
+            13399
+          ]
+        },
+        {
+          "name": "sp-statement-store",
+          "version": "30.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12319,
+            12983,
+            13197,
+            13278,
+            13465,
+            13676,
+            13904
+          ]
+        },
+        {
+          "name": "polkadot-primitives",
+          "version": "27.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12676
+          ]
+        },
+        {
+          "name": "pallet-babe",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-storage-access-test-runtime",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-collator-protocol",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12396,
+            13001,
+            13736
+          ]
+        },
+        {
+          "name": "staging-parachain-info",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-mixnet",
+          "version": "0.32.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845
+          ]
+        },
+        {
+          "name": "polkadot-availability-recovery",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-storage-monitor",
+          "version": "0.32.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-transaction-payment-rpc",
+          "version": "54.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-consensus-aura",
+          "version": "0.51.0",
+          "published": "2026-11-26",
+          "prs": [
+            13610
+          ]
+        },
+        {
+          "name": "snowbridge-pallet-inbound-queue",
+          "version": "0.35.0",
+          "published": "2026-11-26",
+          "prs": [
+            12569,
+            13122
+          ]
+        },
+        {
+          "name": "snowbridge-pallet-inbound-queue-fixtures",
+          "version": "0.43.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-consensus-beefy",
+          "version": "41.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-subsystem-util",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-availability-distribution",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-aura",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-glutton",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-message-queue",
+          "version": "54.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-consensus-grandpa-rpc",
+          "version": "0.48.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-pallet-solo-to-para",
+          "version": "0.33.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-overseer",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-asset-rewards",
+          "version": "0.13.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "frame-metadata-hash-extension",
+          "version": "0.18.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-paged-list",
+          "version": "0.29.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-pov-recovery",
+          "version": "0.37.0",
+          "published": "2026-11-26",
+          "prs": [
+            13399
+          ]
+        },
+        {
+          "name": "snowbridge-inbound-queue-primitives",
+          "version": "0.24.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-ranked-collective",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "sc-consensus",
+          "version": "0.61.0",
+          "published": "2026-11-26",
+          "prs": [
+            13399
+          ]
+        },
+        {
+          "name": "pallet-staking-async",
+          "version": "0.18.0",
+          "published": "2026-11-26",
+          "prs": [
+            13332,
+            13464,
+            13536,
+            13690
+          ]
+        },
+        {
+          "name": "pallet-staking-async-rc-client",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": [
+            13332
+          ]
+        },
+        {
+          "name": "sp-consensus-babe",
+          "version": "0.51.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-staking-async-ah-client",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-consensus-aura",
+          "version": "0.37.0",
+          "published": "2026-11-26",
+          "prs": [
+            13043,
+            13163,
+            13165,
+            13234,
+            13312,
+            13355,
+            13383,
+            13391
+          ]
+        },
+        {
+          "name": "bp-westend",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-delegated-staking",
+          "version": "17.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "sc-consensus-babe-rpc",
+          "version": "0.63.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-consensus",
+          "version": "0.51.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-xcm-precompiles",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": [
+            12229,
+            12900
+          ]
+        },
+        {
+          "name": "mmr-rpc",
+          "version": "49.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-voter-bags",
+          "version": "42.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-core-chain-api",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-basic-authorship",
+          "version": "0.59.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845
+          ]
+        },
+        {
+          "name": "pallet-assets-precompiles",
+          "version": "0.15.0",
+          "published": "2026-11-26",
+          "prs": [
+            12229,
+            12581,
+            12900,
+            13092,
+            13230,
+            13617,
+            13618
+          ]
+        },
+        {
+          "name": "polkadot-node-core-backing",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13385
+          ]
+        },
+        {
+          "name": "staging-node-inspect",
+          "version": "0.41.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-timestamp",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-hop",
+          "version": "0.5.0",
+          "published": "2026-11-26",
+          "prs": [
+            12076,
+            12845
+          ]
+        },
+        {
+          "name": "pallet-revive-eth-rpc",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": [
+            12229,
+            12581,
+            13002,
+            13419,
+            13477,
+            13492,
+            13793
+          ]
+        },
+        {
+          "name": "polkadot-network-bridge",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-system-rpc-runtime-api",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-rpc",
+          "version": "42.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-society",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-pallet-aura-ext",
+          "version": "0.33.0",
+          "published": "2026-11-26",
+          "prs": [
+            13610
+          ]
+        },
+        {
+          "name": "substrate-frame-rpc-system",
+          "version": "57.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845
+          ]
+        },
+        {
+          "name": "pallet-asset-conversion-precompiles",
+          "version": "0.10.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900,
+            13598
+          ]
+        },
+        {
+          "name": "sp-session",
+          "version": "47.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "emulated-integration-tests-common",
+          "version": "44.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12489,
+            13153
+          ]
+        },
+        {
+          "name": "frame-executive",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "sp-virtualization",
+          "version": "0.5.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-core-prospective-parachains",
+          "version": "36.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12396
+          ]
+        },
+        {
+          "name": "pallet-revive-fixtures",
+          "version": "0.18.0",
+          "published": "2026-11-26",
+          "prs": [
+            11079,
+            12229,
+            12581,
+            12806,
+            13039,
+            13085,
+            13190,
+            13204,
+            13261,
+            13413,
+            13501,
+            13613,
+            13617,
+            13618,
+            13620,
+            13621,
+            13624,
+            13689
+          ]
+        },
+        {
+          "name": "polkadot-sdk-frame",
+          "version": "0.20.0",
+          "published": "2026-11-26",
+          "prs": [
+            12753,
+            13548
+          ]
+        },
+        {
+          "name": "pallet-staking-runtime-api",
+          "version": "35.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-beefy-mmr",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13909
+          ]
+        },
+        {
+          "name": "polkadot-erasure-coding",
+          "version": "29.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-timestamp",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-bridge-grandpa",
+          "version": "0.31.0",
+          "published": "2026-11-26",
+          "prs": [
+            13160
+          ]
+        },
+        {
+          "name": "pallet-dev-mode",
+          "version": "33.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "westend-runtime",
+          "version": "41.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            11080,
+            12900,
+            13009,
+            13475,
+            13526,
+            13717,
+            13909
+          ]
+        },
+        {
+          "name": "polkadot-node-core-pvf-prepare-worker",
+          "version": "30.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "xcm-runtime-apis",
+          "version": "0.18.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-primitives-proof-size-hostfunction",
+          "version": "0.22.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-accumulate-and-forward",
+          "version": "0.6.0",
+          "published": "2026-11-26",
+          "prs": [
+            13153
+          ]
+        },
+        {
+          "name": "bp-bridge-hub-cumulus",
+          "version": "0.40.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-state-trie-migration",
+          "version": "59.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-xcm",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13704,
+            13720
+          ]
+        },
+        {
+          "name": "pallet-revive-types",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            12581
+          ]
+        },
+        {
+          "name": "parachains-common",
+          "version": "40.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12489,
+            13873
+          ]
+        },
+        {
+          "name": "substrate-frame-rpc-support",
+          "version": "58.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-rococo",
+          "version": "0.29.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-nfts",
+          "version": "46.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13742
+          ]
+        },
+        {
+          "name": "people-westend-runtime",
+          "version": "0.34.0",
+          "published": "2026-11-26",
+          "prs": [
+            12489,
+            12900,
+            13332,
+            13420,
+            13464,
+            13602,
+            13710,
+            13711,
+            13717,
+            13734,
+            13873
+          ]
+        },
+        {
+          "name": "pallet-remark",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-consensus-slots",
+          "version": "0.51.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-asset-tx-payment",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-statement-table",
+          "version": "28.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-contracts",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-dap",
+          "version": "0.8.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-bridge-messages",
+          "version": "0.31.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-im-online",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12632,
+            13491
+          ]
+        },
+        {
+          "name": "pallet-offences-benchmarking",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-revive",
+          "version": "0.23.0",
+          "published": "2026-11-26",
+          "prs": [
+            5841,
+            11079,
+            12229,
+            12581,
+            12806,
+            12900,
+            13013,
+            13039,
+            13085,
+            13190,
+            13204,
+            13261,
+            13300,
+            13342,
+            13395,
+            13400,
+            13413,
+            13501,
+            13613,
+            13617,
+            13618,
+            13620,
+            13621,
+            13624,
+            13678,
+            13689,
+            13793
+          ]
+        },
+        {
+          "name": "sp-staking",
+          "version": "47.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13464,
+            13491
+          ]
+        },
+        {
+          "name": "bp-relayers",
+          "version": "0.31.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-dispute-distribution",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-pov-validator",
+          "version": "0.16.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-consensus-babe",
+          "version": "0.62.0",
+          "published": "2026-11-26",
+          "prs": [
+            13061
+          ]
+        },
+        {
+          "name": "pallet-xcm-bridge-hub-router",
+          "version": "0.31.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-virtualization",
+          "version": "0.4.0",
+          "published": "2026-11-26",
+          "prs": [
+            13624
+          ]
+        },
+        {
+          "name": "pallet-asset-conversion-ops",
+          "version": "0.20.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "asset-hub-westend-runtime",
+          "version": "0.60.0",
+          "published": "2026-11-26",
+          "prs": [
+            11524,
+            12229,
+            12452,
+            12489,
+            12581,
+            12843,
+            12876,
+            12877,
+            12900,
+            13013,
+            13032,
+            13085,
+            13092,
+            13137,
+            13166,
+            13190,
+            13332,
+            13342,
+            13400,
+            13420,
+            13464,
+            13501,
+            13536,
+            13613,
+            13617,
+            13620,
+            13624,
+            13626,
+            13706,
+            13710,
+            13711,
+            13717,
+            13720,
+            13722,
+            13734,
+            13847,
+            13866,
+            13873,
+            13890
+          ]
+        },
+        {
+          "name": "mmr-gadget",
+          "version": "57.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-fast-unstake",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-api",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "coretime-westend-runtime",
+          "version": "0.34.0",
+          "published": "2026-11-26",
+          "prs": [
+            12750,
+            12876,
+            12900,
+            13286,
+            13359,
+            13717
+          ]
+        },
+        {
+          "name": "snowbridge-test-utils",
+          "version": "0.16.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-subsystem-types",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12396
+          ]
+        },
+        {
+          "name": "pallet-oracle-runtime-api",
+          "version": "0.7.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "rococo-runtime",
+          "version": "41.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            11524,
+            12452,
+            12900,
+            13009,
+            13475
+          ]
+        },
+        {
+          "name": "sc-network-light",
+          "version": "0.61.0",
+          "published": "2026-11-26",
+          "prs": [
+            12725,
+            13677
+          ]
+        },
+        {
+          "name": "polkadot-node-subsystem",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "asset-hub-rococo-runtime",
+          "version": "0.47.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "snowbridge-pallet-system-frontend",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "registrar-primitives",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13060,
+            13084,
+            13091,
+            13096,
+            13112,
+            13282
+          ]
+        },
+        {
+          "name": "sc-rpc-spec-v2",
+          "version": "0.63.0",
+          "published": "2026-11-26",
+          "prs": [
+            11724,
+            12029,
+            12845,
+            12853,
+            13019,
+            13812,
+            13819,
+            13937
+          ]
+        },
+        {
+          "name": "polkadot-node-core-approval-voting",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-service",
+          "version": "44.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845,
+            13297,
+            13571
+          ]
+        },
+        {
+          "name": "bp-asset-hub-westend",
+          "version": "0.35.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-core-parachains-inherent",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-asset-conversion",
+          "version": "34.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13598,
+            13601
+          ]
+        },
+        {
+          "name": "pallet-offences",
+          "version": "49.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-remote-externalities",
+          "version": "0.64.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-system",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12452,
+            13348,
+            13364
+          ]
+        },
+        {
+          "name": "sc-statement-store",
+          "version": "34.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12319,
+            13049,
+            13050,
+            13216,
+            13240,
+            13278,
+            13288,
+            13317,
+            13369,
+            13370,
+            13371,
+            13437,
+            13458,
+            13465,
+            13705,
+            13793,
+            13812,
+            13824,
+            13904,
+            13924
+          ]
+        },
+        {
+          "name": "pallet-asset-conversion-tx-payment",
+          "version": "34.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-service",
+          "version": "0.44.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845
+          ]
+        },
+        {
+          "name": "sc-service",
+          "version": "0.64.0",
+          "published": "2026-11-26",
+          "prs": [
+            12029,
+            12725,
+            12845,
+            13399,
+            13452,
+            13659,
+            13677
+          ]
+        },
+        {
+          "name": "glutton-westend-runtime",
+          "version": "36.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "testnet-parachains-constants",
+          "version": "29.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13332,
+            13464,
+            13866
+          ]
+        },
+        {
+          "name": "sc-storage-chain-sync",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-staking-async-runtime-api",
+          "version": "0.10.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-bridge-relayers",
+          "version": "0.31.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-pallet-xcmp-queue",
+          "version": "0.36.0",
+          "published": "2026-11-26",
+          "prs": [
+            12638,
+            13816
+          ]
+        },
+        {
+          "name": "bp-asset-hub-rococo",
+          "version": "0.36.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-system-v2-runtime-api",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-benchmarking",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            11758,
+            13452
+          ]
+        },
+        {
+          "name": "pallet-child-bounties",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13333,
+            13673
+          ]
+        },
+        {
+          "name": "pallet-election-provider-multi-phase",
+          "version": "53.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-mmr",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13105
+          ]
+        },
+        {
+          "name": "pallet-lottery",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-verify-signature",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-insecure-randomness-collective-flip",
+          "version": "39.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "staging-xcm-executor",
+          "version": "30.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13601,
+            13704
+          ]
+        },
+        {
+          "name": "polkadot-node-core-dispute-coordinator",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "snowbridge-runtime-common",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-parachain-inherent",
+          "version": "0.31.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-consensus-manual-seal",
+          "version": "0.63.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845,
+            13610
+          ]
+        },
+        {
+          "name": "staging-chain-spec-builder",
+          "version": "23.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12586,
+            13302
+          ]
+        },
+        {
+          "name": "pallet-collator-selection",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13337
+          ]
+        },
+        {
+          "name": "sc-allocator",
+          "version": "40.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bridge-hub-test-utils",
+          "version": "0.44.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-hrmp-para",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13548,
+            13656
+          ]
+        },
+        {
+          "name": "pallet-xcm-bridge-hub",
+          "version": "0.28.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "tracing-gum",
+          "version": "28.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-core-primitives",
+          "version": "26.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-relay-chain-rpc-interface",
+          "version": "0.37.0",
+          "published": "2026-11-26",
+          "prs": [
+            13525
+          ]
+        },
+        {
+          "name": "sc-transaction-pool-api",
+          "version": "49.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845
+          ]
+        },
+        {
+          "name": "polkadot-jemalloc-shim",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "staging-xcm-builder",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900,
+            13601
+          ]
+        },
+        {
+          "name": "pallet-root-offences",
+          "version": "49.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-outbound-queue-runtime-api",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-network",
+          "version": "0.37.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-support-procedural",
+          "version": "42.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13349,
+            13421,
+            13548,
+            13750,
+            13752,
+            13935
+          ]
+        },
+        {
+          "name": "polkadot-node-network-protocol",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-migrations",
+          "version": "21.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12489
+          ]
+        },
+        {
+          "name": "pallet-nft-fractionalization",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "pallet-staking-async-rc-runtime-constants",
+          "version": "0.17.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-transaction-payment-rpc-runtime-api",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "xcm-simulator-example",
+          "version": "35.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-consensus-beefy",
+          "version": "33.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            5841
+          ]
+        },
+        {
+          "name": "sp-weights",
+          "version": "37.1.0",
+          "published": "2026-11-26",
+          "prs": [
+            13019
+          ]
+        },
+        {
+          "name": "frame-omni-bencher",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-network-common",
+          "version": "0.57.0",
+          "published": "2026-11-26",
+          "prs": [
+            13399
+          ]
+        },
+        {
+          "name": "pallet-assets",
+          "version": "55.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12581,
+            12674,
+            13059,
+            13230,
+            13626
+          ]
+        },
+        {
+          "name": "pallet-multisig",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-client-db",
+          "version": "0.57.0",
+          "published": "2026-11-26",
+          "prs": [
+            13399
+          ]
+        },
+        {
+          "name": "sp-inherents",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-header-chain",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": [
+            13160
+          ]
+        },
+        {
+          "name": "snowbridge-system-runtime-api",
+          "version": "0.25.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bridge-hub-westend-runtime",
+          "version": "0.39.0",
+          "published": "2026-11-26",
+          "prs": [
+            12569,
+            12876,
+            12900,
+            13122,
+            13640,
+            13717
+          ]
+        },
+        {
+          "name": "sc-keystore",
+          "version": "44.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-example-view-functions",
+          "version": "0.12.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-network-bitswap",
+          "version": "0.39.0",
+          "published": "2026-11-26",
+          "prs": [
+            13398,
+            13445
+          ]
+        },
+        {
+          "name": "cumulus-client-proof-size-recording",
+          "version": "0.6.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-bridge-parachains",
+          "version": "0.31.0",
+          "published": "2026-11-26",
+          "prs": [
+            13408
+          ]
+        },
+        {
+          "name": "snowbridge-pallet-inbound-queue-v2-fixtures",
+          "version": "0.24.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot",
+          "version": "43.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "rococo-runtime-constants",
+          "version": "36.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-executor-wasmtime",
+          "version": "0.48.0",
+          "published": "2026-11-26",
+          "prs": [
+            12725
+          ]
+        },
+        {
+          "name": "pallet-authority-discovery",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-balances",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12318,
+            12674,
+            12900,
+            13230,
+            13661,
+            13717,
+            13733
+          ]
+        },
+        {
+          "name": "polkadot-node-collation-generation",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "parachains-common-types",
+          "version": "0.6.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-client-api",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12725,
+            13399
+          ]
+        },
+        {
+          "name": "frame-election-provider-solution-type",
+          "version": "16.1.2",
+          "published": "2026-11-26",
+          "prs": [
+            13265
+          ]
+        },
+        {
+          "name": "pallet-node-authorization",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-staking-reward-fn",
+          "version": "19.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-system-benchmarking",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-omni-node",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-network-statement",
+          "version": "0.45.0",
+          "published": "2026-11-26",
+          "prs": [
+            12319,
+            12580,
+            13049,
+            13058,
+            13154,
+            13196,
+            13197,
+            13216,
+            13240,
+            13248,
+            13272,
+            13274,
+            13278,
+            13288,
+            13298,
+            13353,
+            13354,
+            13436,
+            13445,
+            13456,
+            13458,
+            13465,
+            13487,
+            13488,
+            13497,
+            13498,
+            13563,
+            13705,
+            13776,
+            13826,
+            13828,
+            13843,
+            13865,
+            13867,
+            13879,
+            13897,
+            13904,
+            13923,
+            13924
+          ]
+        },
+        {
+          "name": "polkadot-approval-distribution",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13152,
+            13932
+          ]
+        },
+        {
+          "name": "sp-crypto-ec-utils",
+          "version": "0.25.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-genesis-builder",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-npos-elections",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13491
+          ]
+        },
+        {
+          "name": "snowbridge-outbound-queue-v2-runtime-api",
+          "version": "0.12.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-ping",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bridge-hub-rococo-runtime",
+          "version": "0.42.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900,
+            13122
+          ]
+        },
+        {
+          "name": "polkadot-availability-bitfield-distribution",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-whitelist",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12452,
+            13257
+          ]
+        },
+        {
+          "name": "polkadot-node-core-provisioner",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-xcm-benchmarks",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-psm",
+          "version": "0.9.0",
+          "published": "2026-11-26",
+          "prs": [
+            12154,
+            13062,
+            13256,
+            13626,
+            13627,
+            13895
+          ]
+        },
+        {
+          "name": "sp-authority-discovery",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-io",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            5841,
+            13452,
+            13624
+          ]
+        },
+        {
+          "name": "pallet-vesting-precompiles",
+          "version": "0.9.0",
+          "published": "2026-11-26",
+          "prs": [
+            13092
+          ]
+        },
+        {
+          "name": "pallet-grandpa",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12422
+          ]
+        },
+        {
+          "name": "substrate-wasm-builder",
+          "version": "36.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13624
+          ]
+        },
+        {
+          "name": "polkadot-sdk",
+          "version": "2611.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12676,
+            13009,
+            13161,
+            13332,
+            13464,
+            13548
+          ]
+        },
+        {
+          "name": "pallet-derivatives",
+          "version": "0.10.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "sp-virtualization-test-fixture",
+          "version": "0.5.0",
+          "published": "2026-11-26",
+          "prs": [
+            13624
+          ]
+        },
+        {
+          "name": "pallet-session",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12489,
+            13332,
+            13337,
+            13432,
+            13491
+          ]
+        },
+        {
+          "name": "snowbridge-merkle-tree",
+          "version": "0.11.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-authorship",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-core-fellowship",
+          "version": "35.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12419,
+            13182
+          ]
+        },
+        {
+          "name": "pallet-nomination-pools-benchmarking",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "sc-cli",
+          "version": "0.65.0",
+          "published": "2026-11-26",
+          "prs": [
+            12586,
+            12725,
+            13024,
+            13399,
+            13677
+          ]
+        },
+        {
+          "name": "pallet-ah-ops",
+          "version": "0.11.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "pallet-session-benchmarking",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "yet-another-parachain-runtime",
+          "version": "0.19.0",
+          "published": "2026-11-26",
+          "prs": [
+            12489,
+            12900,
+            13602
+          ]
+        },
+        {
+          "name": "snowbridge-pallet-outbound-queue",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-arithmetic",
+          "version": "23.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-runtime-metrics",
+          "version": "31.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-network",
+          "version": "0.62.0",
+          "published": "2026-11-26",
+          "prs": [
+            12319,
+            12725,
+            12979,
+            13024,
+            13097,
+            13191,
+            13398,
+            13445,
+            13608,
+            13609,
+            13677
+          ]
+        },
+        {
+          "name": "pallet-nomination-pools-runtime-api",
+          "version": "47.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-xcm-bridge-hub-router",
+          "version": "0.27.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-state-machine",
+          "version": "0.55.0",
+          "published": "2026-11-26",
+          "prs": [
+            12725,
+            13452
+          ]
+        },
+        {
+          "name": "polkadot-node-core-bitfield-signing",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-assets-freezer",
+          "version": "0.20.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900,
+            13059
+          ]
+        },
+        {
+          "name": "pallet-revive-proc-macro",
+          "version": "0.10.1",
+          "published": "2026-11-26",
+          "prs": [
+            13395
+          ]
+        },
+        {
+          "name": "cumulus-test-relay-sproof-builder",
+          "version": "0.29.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-pallet-ethereum-client",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": [
+            13122
+          ]
+        },
+        {
+          "name": "bp-polkadot-core",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-primitives-core",
+          "version": "0.28.0",
+          "published": "2026-11-26",
+          "prs": [
+            12676,
+            13234,
+            13312
+          ]
+        },
+        {
+          "name": "pallet-nfts-runtime-api",
+          "version": "35.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-executor",
+          "version": "0.52.0",
+          "published": "2026-11-26",
+          "prs": [
+            12725
+          ]
+        },
+        {
+          "name": "cumulus-primitives-storage-weight-reclaim",
+          "version": "22.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13532
+          ]
+        },
+        {
+          "name": "pallet-nomination-pools",
+          "version": "49.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "pallet-indices",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-preimage",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13717
+          ]
+        },
+        {
+          "name": "cumulus-pallet-parachain-system",
+          "version": "0.33.0",
+          "published": "2026-11-26",
+          "prs": [
+            12638,
+            12876,
+            13234,
+            13312,
+            13411,
+            13452
+          ]
+        },
+        {
+          "name": "sp-consensus-grandpa",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-benchmarking-cli",
+          "version": "65.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            11758,
+            12725,
+            13390,
+            13452,
+            13793
+          ]
+        },
+        {
+          "name": "generate-bags",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-trie",
+          "version": "48.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-statement-distribution",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-verification-primitives",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-consensus-relay-chain",
+          "version": "0.37.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-bridge-hub-rococo",
+          "version": "0.40.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-omni-node-lib",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": [
+            12319,
+            12586,
+            12845,
+            13049,
+            13240,
+            13278,
+            13391,
+            13458,
+            13498,
+            13520,
+            13665,
+            13793,
+            13812,
+            13924
+          ]
+        },
+        {
+          "name": "cumulus-client-collator",
+          "version": "0.37.0",
+          "published": "2026-11-26",
+          "prs": [
+            13312,
+            13767
+          ]
+        },
+        {
+          "name": "cumulus-pallet-session-benchmarking",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-core-pvf-common",
+          "version": "30.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12725,
+            13452
+          ]
+        },
+        {
+          "name": "pallet-tx-pause",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-version",
+          "version": "48.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-test-utils",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-messages",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-staking",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13491,
+            13527
+          ]
+        },
+        {
+          "name": "pallet-on-demand-para",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13009,
+            13359
+          ]
+        },
+        {
+          "name": "sp-externalities",
+          "version": "0.35.0",
+          "published": "2026-11-26",
+          "prs": [
+            13452
+          ]
+        },
+        {
+          "name": "pallet-mixnet",
+          "version": "0.27.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-parameters",
+          "version": "0.22.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-election-provider-support-benchmarking",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-oracle",
+          "version": "0.8.0",
+          "published": "2026-11-26",
+          "prs": [
+            13852
+          ]
+        },
+        {
+          "name": "sc-consensus-pow",
+          "version": "0.61.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-hrmp-relay",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13548
+          ]
+        },
+        {
+          "name": "pallet-scheduler",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "sc-informant",
+          "version": "0.61.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-application-crypto",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            5841
+          ]
+        },
+        {
+          "name": "pallet-multi-asset-bounties",
+          "version": "0.9.0",
+          "published": "2026-11-26",
+          "prs": [
+            13258,
+            13409
+          ]
+        },
+        {
+          "name": "bridge-runtime-common",
+          "version": "0.32.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-meta-tx",
+          "version": "0.13.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-pallet-weight-reclaim",
+          "version": "0.13.0",
+          "published": "2026-11-26",
+          "prs": [
+            13532
+          ]
+        },
+        {
+          "name": "pallet-nis",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "polkadot-node-core-chain-selection",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "sc-transaction-pool",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12586,
+            12845
+          ]
+        },
+        {
+          "name": "frame-benchmarking-pallet-pov",
+          "version": "41.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-salary",
+          "version": "36.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-tracing",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13666
+          ]
+        },
+        {
+          "name": "sp-hop",
+          "version": "0.5.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-mixnet",
+          "version": "0.23.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-core-candidate-validation",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13637,
+            13780
+          ]
+        },
+        {
+          "name": "collectives-westend-runtime",
+          "version": "38.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            11524,
+            12876,
+            12900,
+            13259,
+            13717
+          ]
+        },
+        {
+          "name": "polkadot-runtime-parachains",
+          "version": "31.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            11080,
+            13009,
+            13112,
+            13475,
+            13526,
+            13547,
+            13548
+          ]
+        },
+        {
+          "name": "sc-rpc-api",
+          "version": "0.62.0",
+          "published": "2026-11-26",
+          "prs": [
+            11724,
+            13485,
+            13812
+          ]
+        },
+        {
+          "name": "polkadot-node-core-runtime-api",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13780
+          ]
+        },
+        {
+          "name": "pallet-atomic-swap",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-referenda",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            11524
+          ]
+        },
+        {
+          "name": "sp-offchain",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-pallet-ethereum-client-fixtures",
+          "version": "0.33.0",
+          "published": "2026-11-26",
+          "prs": [
+            13122
+          ]
+        },
+        {
+          "name": "pallet-revive-uapi",
+          "version": "0.15.8",
+          "published": "2026-11-26",
+          "prs": [
+            11079,
+            13085,
+            13261,
+            13413,
+            13617,
+            13624,
+            13689
+          ]
+        },
+        {
+          "name": "snowbridge-pallet-system-v2",
+          "version": "0.15.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-primitives-timestamp",
+          "version": "0.29.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "polkadot-runtime-common",
+          "version": "35.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            5841,
+            13084,
+            13091,
+            13096,
+            13112,
+            13113,
+            13547,
+            13548
+          ]
+        },
+        {
+          "name": "pallet-collective-content",
+          "version": "0.29.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bridge-hub-common",
+          "version": "0.25.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-cli",
+          "version": "44.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12586,
+            13520,
+            13736
+          ]
+        },
+        {
+          "name": "polkadot-node-clock",
+          "version": "7.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "assets-common",
+          "version": "0.43.0",
+          "published": "2026-11-26",
+          "prs": [
+            12229
+          ]
+        },
+        {
+          "name": "cumulus-relay-chain-minimal-node",
+          "version": "0.44.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-consensus-epochs",
+          "version": "0.61.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-rpc-server",
+          "version": "35.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12797,
+            13045
+          ]
+        },
+        {
+          "name": "pallet-assets-holder",
+          "version": "0.15.0",
+          "published": "2026-11-26",
+          "prs": [
+            12581,
+            13059,
+            13661
+          ]
+        },
+        {
+          "name": "pallet-vesting",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13016
+          ]
+        },
+        {
+          "name": "snowbridge-outbound-queue-primitives",
+          "version": "0.15.0",
+          "published": "2026-11-26",
+          "prs": [
+            13122
+          ]
+        },
+        {
+          "name": "pallet-transaction-payment",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12877
+          ]
+        },
+        {
+          "name": "sp-block-builder",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13840
+          ]
+        },
+        {
+          "name": "polkadot-node-core-av-store",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-beefy",
+          "version": "52.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-collator-discovery",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13539,
+            13562
+          ]
+        },
+        {
+          "name": "cumulus-client-consensus-common",
+          "version": "0.37.0",
+          "published": "2026-11-26",
+          "prs": [
+            13163,
+            13355
+          ]
+        },
+        {
+          "name": "sc-runtime-utilities",
+          "version": "0.12.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-parachains",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-runtime",
+          "version": "0.30.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-parachain-primitives",
+          "version": "25.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12638,
+            13548
+          ]
+        },
+        {
+          "name": "xcm-simulator",
+          "version": "33.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12638
+          ]
+        },
+        {
+          "name": "sc-consensus-slots",
+          "version": "0.61.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "sc-network-types",
+          "version": "0.24.0",
+          "published": "2026-11-26",
+          "prs": [
+            13398,
+            13445
+          ]
+        },
+        {
+          "name": "frame-election-provider-support",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13265,
+            13860
+          ]
+        },
+        {
+          "name": "pallet-safe-mode",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-primitives-aura",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-conviction-voting",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13001
+          ]
+        },
+        {
+          "name": "westend-runtime-constants",
+          "version": "36.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "subkey",
+          "version": "38.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-sync-state-rpc",
+          "version": "0.62.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-registrar-para",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13060,
+            13084,
+            13091,
+            13096,
+            13112,
+            13113
+          ]
+        },
+        {
+          "name": "pallet-bounties",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13673,
+            13878
+          ]
+        },
+        {
+          "name": "cumulus-pallet-xcm",
+          "version": "0.29.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-registrar-relay",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13060,
+            13084,
+            13091,
+            13096,
+            13112,
+            13113
+          ]
+        },
+        {
+          "name": "pallet-alliance",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13259
+          ]
+        },
+        {
+          "name": "cumulus-client-bootnodes",
+          "version": "0.16.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-gossip-support",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-core-pvf",
+          "version": "37.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-asset-rate",
+          "version": "30.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-root-testing",
+          "version": "26.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-metrics",
+          "version": "36.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-chain-spec",
+          "version": "55.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13302
+          ]
+        },
+        {
+          "name": "sc-consensus-beefy-rpc",
+          "version": "42.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-tips",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-pgas-allowance",
+          "version": "0.6.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "bp-xcm-bridge-hub",
+          "version": "0.16.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-pallet-outbound-queue-v2",
+          "version": "0.15.0",
+          "published": "2026-11-26",
+          "prs": [
+            13122
+          ]
+        },
+        {
+          "name": "sc-executor-common",
+          "version": "0.48.0",
+          "published": "2026-11-26",
+          "prs": [
+            12725,
+            13624
+          ]
+        },
+        {
+          "name": "pallet-bags-list",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13184
+          ]
+        },
+        {
+          "name": "polkadot-node-core-approval-voting-parallel",
+          "version": "0.20.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-treasury",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13491
+          ]
+        },
+        {
+          "name": "sc-rpc",
+          "version": "58.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845,
+            13485
+          ]
+        },
+        {
+          "name": "xcm-emulator",
+          "version": "0.39.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-primitives-utility",
+          "version": "0.36.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-utility",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13259
+          ]
+        },
+        {
+          "name": "pallet-democracy",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13491
+          ]
+        },
+        {
+          "name": "sc-offchain",
+          "version": "57.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-api-proc-macro",
+          "version": "29.0.1",
+          "published": "2026-11-26",
+          "prs": [
+            13439
+          ]
+        },
+        {
+          "name": "sp-keyring",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13042
+          ]
+        },
+        {
+          "name": "frame-support",
+          "version": "50.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12674,
+            12877,
+            13031,
+            13059,
+            13230,
+            13464,
+            13491,
+            13661,
+            13750,
+            13752,
+            13935
+          ]
+        },
+        {
+          "name": "sp-transaction-pool",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "binary-merkle-tree",
+          "version": "13.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "substrate-rpc-client",
+          "version": "0.62.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "frame-try-runtime",
+          "version": "0.56.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-membership",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-executor-polkavm",
+          "version": "0.45.0",
+          "published": "2026-11-26",
+          "prs": [
+            12725,
+            13624
+          ]
+        },
+        {
+          "name": "snowbridge-pallet-system",
+          "version": "0.26.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-node-primitives",
+          "version": "29.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13637
+          ]
+        },
+        {
+          "name": "sc-authority-discovery",
+          "version": "0.63.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-block-builder",
+          "version": "0.53.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-network-gossip",
+          "version": "0.62.0",
+          "published": "2026-11-26",
+          "prs": [
+            12694,
+            13358,
+            13521
+          ]
+        },
+        {
+          "name": "pallet-contracts-mock-network",
+          "version": "32.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12638,
+            12900
+          ]
+        },
+        {
+          "name": "pallet-recovery",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12490
+          ]
+        },
+        {
+          "name": "polkadot-rpc",
+          "version": "38.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            12845
+          ]
+        },
+        {
+          "name": "pallet-collective",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": [
+            13259
+          ]
+        },
+        {
+          "name": "cumulus-primitives-parachain-inherent",
+          "version": "0.28.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-pallet-inbound-queue-v2",
+          "version": "0.24.0",
+          "published": "2026-11-26",
+          "prs": [
+            13122
+          ]
+        },
+        {
+          "name": "sc-state-db",
+          "version": "0.46.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-beacon-primitives",
+          "version": "0.23.0",
+          "published": "2026-11-26",
+          "prs": [
+            12569,
+            13122,
+            13640
+          ]
+        },
+        {
+          "name": "cumulus-client-resubmission-store",
+          "version": "0.3.0",
+          "published": "2026-11-26",
+          "prs": [
+            13383
+          ]
+        },
+        {
+          "name": "slot-range-helper",
+          "version": "26.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "pallet-broker",
+          "version": "0.31.0",
+          "published": "2026-11-26",
+          "prs": [
+            12689,
+            12750,
+            13040,
+            13286,
+            13311,
+            13359
+          ]
+        },
+        {
+          "name": "snowbridge-runtime-test-common",
+          "version": "0.35.0",
+          "published": "2026-11-26",
+          "prs": [
+            13122
+          ]
+        },
+        {
+          "name": "polkadot-node-core-pvf-execute-worker",
+          "version": "30.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "polkadot-primitives-test-helpers",
+          "version": "0.7.0",
+          "published": "2026-11-26",
+          "prs": [
+            12676
+          ]
+        },
+        {
+          "name": "pallet-identity",
+          "version": "51.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "revive-dev-runtime",
+          "version": "0.14.0",
+          "published": "2026-11-26",
+          "prs": [
+            12900
+          ]
+        },
+        {
+          "name": "pallet-skip-feeless-payment",
+          "version": "25.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-cli",
+          "version": "0.36.0",
+          "published": "2026-11-26",
+          "prs": [
+            13525
+          ]
+        },
+        {
+          "name": "asset-test-utils",
+          "version": "45.0.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sc-network-transactions",
+          "version": "0.61.0",
+          "published": "2026-11-26",
+          "prs": []
+        },
+        {
+          "name": "sp-consensus-pow",
+          "version": "0.51.0",
+          "published": "2026-11-26",
           "prs": []
         }
       ]
