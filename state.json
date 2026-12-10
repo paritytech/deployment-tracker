@@ -62,7 +62,7 @@
       "ws": "wss://kusama-asset-hub-rpc.polkadot.io",
       "field_name": "AH Kusama",
       "block_explorer_url": "https://assethub-kusama.subscan.io",
-      "last_seen_commit": "66effb2be159ba5fdd082245b558dfd190ff5f12",
+      "last_seen_commit": "85d06de2e6611a0c3e608a6be5b6fb73d616e64d",
       "upgrades": [
         {
           "spec_version": 2001000,
@@ -142,7 +142,7 @@
       "ws": "wss://polkadot-asset-hub-rpc.polkadot.io",
       "field_name": "AH Polkadot",
       "block_explorer_url": "https://assethub-polkadot.subscan.io",
-      "last_seen_commit": "66effb2be159ba5fdd082245b558dfd190ff5f12",
+      "last_seen_commit": "85d06de2e6611a0c3e608a6be5b6fb73d616e64d",
       "upgrades": [
         {
           "spec_version": 2000007,
@@ -238,7 +238,7 @@
       ]
     }
   ],
-  "last_processed_tag": "polkadot-stable2611",
+  "last_processed_tag": "polkadot-stable2606-6",
   "releases": [
     {
       "tag": "polkadot-stable2407-1",
@@ -52335,6 +52335,324 @@
           "name": "sp-consensus-pow",
           "version": "0.51.0",
           "published": "2026-11-26",
+          "prs": []
+        }
+      ]
+    },
+    {
+      "tag": "polkadot-stable2606-6",
+      "prev_tag": "polkadot-stable2606-5",
+      "crates": [
+        {
+          "name": "assets-common",
+          "version": "0.44.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "emulated-integration-tests-common",
+          "version": "45.0.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-pallet-inbound-queue-v2",
+          "version": "0.25.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "cumulus-client-service",
+          "version": "0.45.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-pallet-inbound-queue",
+          "version": "0.36.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "cumulus-relay-chain-minimal-node",
+          "version": "0.45.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "polkadot-omni-node-lib",
+          "version": "0.27.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-assets",
+          "version": "53.0.2",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "asset-hub-westend-runtime",
+          "version": "0.61.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-child-bounties",
+          "version": "52.0.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "rococo-runtime",
+          "version": "42.0.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "cumulus-pallet-parachain-system",
+          "version": "0.30.1",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-election-provider-multi-block",
+          "version": "0.15.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "asset-hub-rococo-runtime",
+          "version": "0.48.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-multi-asset-bounties",
+          "version": "0.6.2",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-bounties",
+          "version": "52.0.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-inbound-queue-primitives",
+          "version": "0.25.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-revive",
+          "version": "0.24.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-revive-fixtures",
+          "version": "0.19.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-vesting-precompiles",
+          "version": "0.10.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "frame-omni-bencher",
+          "version": "0.31.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "penpal-runtime",
+          "version": "0.52.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-xcm",
+          "version": "29.2.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "bridge-hub-test-utils",
+          "version": "0.45.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "cumulus-pallet-xcmp-queue",
+          "version": "0.34.1",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "cumulus-relay-chain-inprocess-interface",
+          "version": "0.45.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-assets-precompiles",
+          "version": "0.16.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "cumulus-primitives-utility",
+          "version": "0.34.2",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "staging-xcm-builder",
+          "version": "29.1.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "bridge-hub-rococo-runtime",
+          "version": "0.43.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-mmr",
+          "version": "49.0.1",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "sp-mmr-primitives",
+          "version": "43.1.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "polkadot-sdk",
+          "version": "2606.7.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "bridge-hub-westend-runtime",
+          "version": "0.40.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "polkadot-service",
+          "version": "45.0.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-beefy-mmr",
+          "version": "50.1.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-pallet-inbound-queue-v2-fixtures",
+          "version": "0.25.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "frame-support",
+          "version": "48.1.2",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "snowbridge-pallet-inbound-queue-fixtures",
+          "version": "0.44.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-asset-conversion-precompiles",
+          "version": "0.11.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "polkadot-cli",
+          "version": "45.0.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-revive-eth-rpc",
+          "version": "0.23.1",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "polkadot-jemalloc-shim",
+          "version": "0.15.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "sc-consensus-grandpa",
+          "version": "0.46.1",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "frame-system",
+          "version": "48.0.1",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "staging-xcm-executor",
+          "version": "28.1.2",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "westend-runtime",
+          "version": "39.0.2",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-revive-uapi",
+          "version": "0.15.9",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "polkadot-omni-node",
+          "version": "0.27.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "asset-test-utils",
+          "version": "46.0.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "polkadot",
+          "version": "44.0.0",
+          "published": "2026-12-10",
+          "prs": []
+        },
+        {
+          "name": "pallet-xcm-precompiles",
+          "version": "0.15.0",
+          "published": "2026-12-10",
           "prs": []
         }
       ]
