@@ -248,6 +248,13 @@
           "block_hash": "0x59695f43ce7b19fed1d5d1288429ffb56e614fa9cece9d5679108eca557d75c4",
           "date": "2026-12-11T12:07:36+00:00",
           "block_url": "https://assethub-polkadot.subscan.io/block/24264975"
+        },
+        {
+          "spec_version": 2007002,
+          "block_number": 24490780,
+          "block_hash": "0x84e8c239b6c6b0c0444bcc8fc747d9979e8b131d00aa579f2b018f37d083cf66",
+          "date": "2026-12-16T20:27:36+00:00",
+          "block_url": "https://assethub-polkadot.subscan.io/block/24490780"
         }
       ]
     }
